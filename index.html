@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>App</title>
+<script>
+var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+if (/android/i.test(userAgent)) {
+  window.location.href = "https://play.google.com/store/apps/details?id=com.io.hats_31";
+} else if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+  window.location.href = "https://apps.apple.com/mx/app/thirtyone-hats/id6698876846";
+} else {
+  window.location.href = "https://apps.apple.com/mx/app/thirtyone-hats/id6698876846";
+}
+</script>
+</head>
+<body>
+Redirigiendo...
+</body>
+</html>
